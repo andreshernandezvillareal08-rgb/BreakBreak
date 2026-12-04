@@ -1,33 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="1c08f659-0a3d-452f-a5c3-8b60fea49932" name="Changes" comment="T4PR actualizado">
-      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/hibernate_orm_community_dialects.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/hibernate_orm_core.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/libraries/xerial_sqlite_jdbc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/brickbreak/MainPersistencia.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/brickbreak/components/LevelAdminPanel.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/brickbreak/components/LevelEditorDialog.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/brickbreak/components/ScoreTableModel.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/brickbreak/config/HibernateUtil.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/brickbreak/dao/LevelDAO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/brickbreak/dao/ScoreDAO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/brickbreak/entity/Level.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/brickbreak/entity/Score.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/brickbreak/service/ScoreService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/components/NameEntryPanel.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/util/FontCache.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/util/Score.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/util/ScoreManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/persistence.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/BreakBreak.iml" beforeDir="false" afterPath="$PROJECT_DIR$/BreakBreak.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/breakbreak/app/GameComponentDemoFrame.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/app/GameComponentDemoFrame.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/breakbreak/app/GameComponentDemoFrame.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/app/GameComponentDemoFrame.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/breakbreak/events/GameLoop.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/events/GameLoop.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/breakbreak/events/PowerUpManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/breakbreak/events/PowerUpManager.java" afterDir="false" />
-    </list>
+    <list default="true" id="1c08f659-0a3d-452f-a5c3-8b60fea49932" name="Changes" comment="T5PR FINAL" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -181,7 +155,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="T4PR actualizado" />
-    <option name="LAST_COMMIT_MESSAGE" value="T4PR actualizado" />
+    <MESSAGE value="T5PR FINAL" />
+    <option name="LAST_COMMIT_MESSAGE" value="T5PR FINAL" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

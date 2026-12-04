@@ -25,7 +25,7 @@ public class PowerUpManager {
         RED_NARROW
     }
 
-    private static final double DROP_CHANCE = 1;
+    private static final double DROP_CHANCE = 0.35;
     private static final int LASER_DURATION_MS = 5000;
     private static final int LASER_FIRE_INTERVAL_MS = 320;
     private static final int LASER_SPEED_PX = 10;
